@@ -16,4 +16,4 @@
 .info-card { display: flex; justify-content: space-between; background: #0f172a; padding: 11px 12px; border-radius: 8px; margin-bottom: 9px; font-size: 13px; }
 .green { color: #22c55e; } .blue { color: #60a5fa; } .orange { color: #f59e0b; }
 .controls-box { background: #0f172a; padding: 12px; border-radius: 8px; margin-top: 14px; font-size: 13px; line-height: 1.7; }
-.note { background: #0f172a; padding: 12px; border-radius: 8px; font-size: 13px; line-height: 1.55; margin-top: 14px; color: #cbd5e1; }
+.note { background: #0f172a; padding: 12px; border-radius: 8px; font-size: 13px; line-height: 1.45; margin-top: 14px; color: #cbd5e1; }
