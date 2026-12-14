@@ -1,0 +1,26 @@
+{
+  "project": "AeroTwin - Week 1",
+  "pde": "dT/dt = alpha * (d2T/dx2 + d2T/dy2)",
+  "best_val_loss": 6.26986293355003e-05,
+  "total_params": 50177,
+  "config": {
+    "ALPHA": 0.1,
+    "Lx": 1.0,
+    "Ly": 1.0,
+    "T_MAX": 1.0,
+    "INPUT_DIM": 3,
+    "HIDDEN_DIM": 128,
+    "NUM_LAYERS": 4,
+    "OUTPUT_DIM": 1,
+    "EPOCHS": 3000,
+    "BATCH_SIZE": 4096,
+    "LR": 0.001,
+    "WEIGHT_DECAY": 1e-05,
+    "SCHEDULER_PATIENCE": 500,
+    "SEED": 42,
+    "SAVE_DIR": "outputs/week1",
+    "CHECKPOINT": "heat_pinn_week1.pt",
+    "PLOT_NAME": "week1_heatmap.png"
+  },
+  "timestamp": "2026-12-14T14:48:21.433729"
+}
